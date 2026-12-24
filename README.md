@@ -21,7 +21,7 @@ It has its own cursor, and it asks before anything big.
 **[Pallow](https://dotmoon.vercel.app/pallow)** types what you say, without the uhms.<br>
 **[Manilla](https://dotmoon.vercel.app/manilla)** puts your files in color.<br>
 **[Something](https://dotmoon.vercel.app/something)** keeps notes that remember you.<br>
-**[Snapsack](https://dotmoon.vercel.app/snapsack)** finds a screenshot when you describe it..
+**[Snapsack](https://dotmoon.vercel.app/snapsack)** finds a screenshot when you describe it.
 
 <br>
 
