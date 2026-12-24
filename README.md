@@ -15,8 +15,8 @@ It has its own cursor, and it asks before anything big.
 <a href="https://dotmoon.vercel.app/pallow"><img src="pallow.svg" width="49%" alt="Pallow. You say: uhm so let’s meet on tuesday no wait friday at like eight, fire emoji. It types: Let’s meet on Friday at 8, with a fire emoji."></a>
 <a href="https://dotmoon.vercel.app/manilla"><img src="manilla.svg" width="49%" alt="Manilla. A wall of grey folders turns into color, and every folder gets its own icon."></a>
 
-<a href="https://dotmoon.vercel.app/something"><img src="something.webp" width="49%" alt="Something. Notes that remember you."></a>
-<a href="https://dotmoon.vercel.app/snapsack"><img src="snapsack.webp" width="49%" alt="Snapsack. Describe a screenshot. Snapsack finds it."></a>
+<a href="https://dotmoon.vercel.app/something"><picture><source media="(prefers-reduced-motion: reduce)" srcset="something-still.webp"><img src="something.webp" width="49%" alt="Something. Notes that remember you."></picture></a>
+<a href="https://dotmoon.vercel.app/snapsack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="snapsack-still.webp"><img src="snapsack.webp" width="49%" alt="Snapsack. Describe a screenshot. Snapsack finds it."></picture></a>
 
 **[Pallow](https://dotmoon.vercel.app/pallow)** types what you say, without the uhms.<br>
 **[Manilla](https://dotmoon.vercel.app/manilla)** puts your files in color.<br>
