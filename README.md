@@ -3,16 +3,30 @@
 <a href="https://dotmoon.vercel.app"><img src="dotmoon.svg" width="100%" alt="DotMoon. We make free software. Mostly AI."></a>
 
 <br>
+<br>
 
-## First up: Moonwalk
+<a href="https://dotmoon.vercel.app/moonwalk"><img src="moonwalk.webp" width="100%" alt="Moonwalk’s own cursor moves a dentist appointment to Friday inside a glass window."></a>
 
-Say what you want done, and it does it on your computer or your phone.<br>
+**[Moonwalk](https://dotmoon.vercel.app/moonwalk)** does things for you, on your computer or your phone.<br>
 It has its own cursor, and it asks before anything big.
 
-<a href="https://dotmoon.vercel.app/moonwalk"><img src="moonwalk.webp" width="100%" alt="Moonwalk's own cursor moves a dentist appointment to Friday inside a glass window."></a>
+<br>
 
-**[Get Moonwalk](https://dotmoon.vercel.app/moonwalk)** &nbsp;·&nbsp; **[See the code](https://github.com/dotmoonAI/Moonwalk)** &nbsp;·&nbsp; **[DotMoon](https://dotmoon.vercel.app)**
+<a href="https://dotmoon.vercel.app/pallow"><img src="pallow.svg" width="49%" alt="Pallow. You say: uhm so let’s meet on tuesday no wait friday at like eight, fire emoji. It types: Let’s meet on Friday at 8, with a fire emoji."></a>
+<a href="https://dotmoon.vercel.app/manilla"><img src="manilla.svg" width="49%" alt="Manilla. A wall of grey folders turns into color, and every folder gets its own icon."></a>
 
-<sub>Free for Windows, Linux and Android. Look at the code all you want. Just don’t steal it.</sub>
+<a href="https://dotmoon.vercel.app/something"><img src="something.webp" width="49%" alt="Something. Notes that remember you."></a>
+<a href="https://dotmoon.vercel.app/snapsack"><img src="snapsack.webp" width="49%" alt="Snapsack. Describe a screenshot. Snapsack finds it."></a>
+
+**[Pallow](https://dotmoon.vercel.app/pallow)** types what you say, without the uhms.<br>
+**[Manilla](https://dotmoon.vercel.app/manilla)** puts your files in color.<br>
+**[Something](https://dotmoon.vercel.app/something)** keeps notes that remember you.<br>
+**[Snapsack](https://dotmoon.vercel.app/snapsack)** finds a screenshot when you describe it. Coming very soon.
+
+<br>
+
+**[Get them all, free](https://dotmoon.vercel.app)**
+
+<sub>For Windows and Android. Moonwalk is on Linux too.<br>Look at the code all you want. Just don’t steal it.</sub>
 
 </div>
